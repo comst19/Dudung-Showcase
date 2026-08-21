@@ -1,0 +1,28 @@
+.DS_Store
+Thumbs.db
+
+# Local editor and tooling state
+.idea/
+.vscode/
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+local.properties
+keystore.properties
+secrets.properties
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+credentials*.json
+
+# Generated files
+node_modules/
+dist/
+build/
+coverage/
+.cache/
